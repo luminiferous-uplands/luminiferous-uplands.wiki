@@ -1,0 +1,1 @@
+Lodestone is a mineral block that generates in veins underground in the Uplands. When placed, lodestone will fall to the ground unless supported on at least one side by a solid block, or by a chain of not more than three lodestone blocks. If a falling block of lodestone lands on the player, it will deal damage to the player.
